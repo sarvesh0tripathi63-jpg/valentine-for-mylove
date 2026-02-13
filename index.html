@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Janki ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO -->
+<div id="introScreen">
+  <h1>Happy Valentine Week Janki ❤️</h1>
+  <p>Click to begin our love story 💖</p>
+  <button onclick="startExperience()">Start ❤️</button>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="assets/music/romantic.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SLIDES -->
+<div class="slideshow" id="slides">
+
+<!-- VALENTINE WEEK -->
+<div class="slide"><h2>🌹 Rose Day</h2><p>Tum meri life ka sabse khoobsurat phool ho.</p><button onclick="next()">Next ➜</button></div>
+<div class="slide"><h2>💍 Propose Day</h2><p>Main har din tumhe choose karta hoon.</p><button onclick="next()">Next ➜</button></div>
+<div class="slide"><h2>🍫 Chocolate Day</h2><p>Tum meri life ki sabse sweet chocolate ho.</p><button onclick="next()">Next ➜</button></div>
+<div class="slide"><h2>🧸 Teddy Day</h2><p>Kaash main tumhara teddy hota.</p><button onclick="next()">Next ➜</button></div>
+<div class="slide"><h2>🤝 Promise Day</h2><p>Main hamesha tumhare saath rahunga.</p><button onclick="next()">Next ➜</button></div>
+<div class="slide"><h2>🤗 Hug Day</h2><p>Tumhara hug meri safest place hai.</p><button onclick="next()">Next ➜</button></div>
+<div class="slide"><h2>😘 Kiss Day</h2><p>Tumhari ek kiss meri sari tension door kar deti hai.</p><button onclick="next()">Next ➜</button></div>
+<div class="slide">
+  <h2>❤️ Valentine’s Day</h2>
+  <p>Tum meri zindagi ka sabse beautiful decision ho.</p>
+  <button onclick="next()">Start Memories ➜</button>
+</div>
+
+
+<!-- PHOTO SLIDES -->
+<div class="slide"><img src="assets/photos/photo1.jpeg"><p>Tumhari smile meri duniya roshan karti hai.<br>Tum meri peace ho.<br>Tum meri khushi ho.<br>Tum meri aadat ho.<br>Main tumse bahut pyaar karta hoon.</p></div>
+<div class="slide"><img src="assets/photos/photo2.jpeg"><p>Tumhare saath khade rehna sukoon deta hai.<br>Tum meri strength ho.<br>Tum meri khushi ho.<br>Tum meri life ho.<br>Main hamesha tumhara saath dunga.</p></div>
+<div class="slide"><img src="assets/photos/photo3.jpeg"><p>Ye heart hamari kahani hai.<br>Do log par ek dil.<br>Tum meri reality ho.<br>Tum meri smile ho.<br>Tum meri forever ho.</p></div>
+<div class="slide"><img src="assets/photos/photo4.jpeg"><p>Tumhare paas duniya ruk jati hai.<br>Tum meri comfort ho.<br>Tum meri shanti ho.<br>Tum meri happiness ho.<br>Main tumhe kabhi khona nahi chahta.</p></div>
+<div class="slide"><img src="assets/photos/photo5.jpeg"><p>Tum meri muskaan ka reason ho.<br>Tum meri dua ka jawab ho.<br>Tum meri future ho.<br>Tum meri khushi ho.<br>Main tumhe hamesha chahunga.</p></div>
+<div class="slide"><img src="assets/photos/photo6.jpeg"><p>Tum meri peace ho.<br>Tum meri comfort ho.<br>Tum meri life ka beautiful part ho.<br>Tumhare saath sab meaningful lagta hai.<br>Tum meri happiness ho.</p></div>
+<div class="slide"><img src="assets/photos/photo7.jpeg"><p>Tum meri pyari aadat ho.<br>Tum meri khushi ho.<br>Tum meri jaan ho.<br>Tum meri smile ho.<br>Main tumse pyaar karta hoon.</p></div>
+<div class="slide"><img src="assets/photos/photo8.jpeg"><p>Har memory tumhare saath special hai.<br>Tum meri life ho.<br>Tum meri story ho.<br>Tum meri world ho.<br>Main tumhare bina adhura hoon.</p></div>
+<div class="slide"><img src="assets/photos/photo9.jpeg"><p>Tum meri kahani ka chapter ho.<br>Tum meri reality ho.<br>Tum meri smile ho.<br>Tum meri world ho.<br>Main tumhe forever chahunga.</p></div>
+<div class="slide"><img src="assets/photos/photo10.jpeg"><p>Tumhari smile sunshine hai.<br>Tum meri roshni ho.<br>Tum meri energy ho.<br>Tum meri peace ho.<br>Main tumse pyaar karta hoon.</p></div>
+<div class="slide"><img src="assets/photos/photo11.jpeg"><p>Main tumhe roz zyada pyaar karta hoon.<br>Tum meri life ho.<br>Tum meri happiness ho.<br>Tum meri habit ho.<br>Tum meri forever ho.</p></div>
+<div class="slide"><img src="assets/photos/photo12.jpeg"><p>Tum meri pyari habit ho.<br>Tum meri zarurat ho.<br>Tum meri smile ho.<br>Tum meri peace ho.<br>Main tumhare bina adhura hoon.</p></div>
+<div class="slide"><img src="assets/photos/photo13.jpeg"><p>Tumhare bina duniya adhoori hai.<br>Tum meri completeness ho.<br>Tum meri story ho.<br>Tum meri khushi ho.<br>Main tumse pyaar karta hoon.</p></div>
+<div class="slide"><img src="assets/photos/photo14.jpeg"><p>Tum meri forever ho.<br>Tum meri destiny ho.<br>Tum meri life ho.<br>Tum meri happiness ho.<br>Main tumhe kabhi nahi chhodunga.</p></div>
+<div class="slide"><img src="assets/photos/photo15.jpeg"><p>Tum meri destiny ho.<br>Tum meri choice ho.<br>Tum meri future ho.<br>Tum meri world ho.<br>Main tumhe hamesha chahunga.</p></div>
+<div class="slide"><img src="assets/photos/photo16.jpeg"><p>Tum meri life ka best decision ho.<br>Tum meri jaan ho.<br>Tum meri smile ho.<br>Tum meri forever ho.<br>Main tumse hamesha pyaar karunga.</p></div>
+
+<!-- QUIZ (10 slides) -->
+<div class="slide"><h2>1️⃣ Kya tum mujhse pyaar karti ho?</h2><button onclick="next()">Haan ❤️</button></div>
+<div class="slide"><h2>2️⃣ Kya main tumhara favourite hoon?</h2><button onclick="next()">Haan 💖</button></div>
+<div class="slide"><h2>3️⃣ Kya tum mujhe miss karti ho?</h2><button onclick="next()">Haan 🥰</button></div>
+<div class="slide"><h2>4️⃣ Kya tum meri ho?</h2><button onclick="next()">Haan ❤️</button></div>
+<div class="slide"><h2>5️⃣ Kya tum shaadi karogi?</h2><button onclick="next()">Haan 💍</button></div>
+<div class="slide"><h2>6️⃣ Kya tum mujhe hug dogi?</h2><button onclick="next()">Haan 🤗</button></div>
+<div class="slide"><h2>7️⃣ Kya main cute hoon?</h2><button onclick="next()">Haan 😘</button></div>
+<div class="slide"><h2>8️⃣ Kya tum mujhe hamesha pyaar karogi?</h2><button onclick="next()">Forever 💖</button></div>
+<div class="slide"><h2>9️⃣ Kya main tumhari life hoon?</h2><button onclick="next()">Haan ❤️</button></div>
+<div class="slide"><h2>🔟 Kya tum meri forever Valentine ho?</h2><button onclick="next()">Haan 💞</button></div>
+
+<!-- FINAL PROPOSAL -->
+<div class="slide">
+<h2>Will you be my Valentine, Janki? 💖</h2>
+<button onclick="next()">Yes 😍</button>
+<button onclick="next()">Yes 😜</button>
+</div>
+
+<!-- FINAL MESSAGE -->
+<div class="slide">
+<h1>HAPPY VALENTINE DAY<br>MY SWEETHEART 💖</h1>
+<p>😘💋❤️😘💋❤️</p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
